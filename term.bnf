@@ -1,0 +1,10 @@
+
+
+                        term  ::=  argument ( "∩" | "∪" ) argument
+
+                                |  argument<NO_WHITESPACE>"ᶜ"
+
+                                |  "∅" 
+
+                                ;
+
