@@ -1,5 +1,10 @@
 Variable x: 𝖤𝗅𝖾𝗆𝖾𝗇𝗍
-Variable 𝒞: 𝖢𝗈𝗅𝗅𝖾𝖼𝗍𝗂𝗈𝗇
 
-Axiom (Complements)
+Variable 𝒪: 𝖮𝗉𝖾𝗇𝖢𝗈𝗅𝗅𝖾𝖼𝗍𝗂𝗈𝗇
+Variable 𝒞: 𝖢𝗅𝗈𝗌𝖾𝖽𝖢𝗈𝗅𝗅𝖾𝖼𝗍𝗂𝗈𝗇
+
+Axiom (OpenComplements)
+  x is an 𝘦𝘭𝘦𝘮𝘦𝘯𝘵 𝘰𝘧 𝒪 𝗂𝖿𝖿 ¬(x is an 𝘦𝘭𝘦𝘮𝘦𝘯𝘵 𝘰𝘧 𝒪ᶜ)
+
+Axiom (ClosedComplements)
   x is an 𝘦𝘭𝘦𝘮𝘦𝘯𝘵 𝘰𝘧 𝒞 𝗂𝖿𝖿 ¬(x is an 𝘦𝘭𝘦𝘮𝘦𝘯𝘵 𝘰𝘧 𝒞ᶜ)
