@@ -1,5 +1,5 @@
 
 
-                        term  ::=  argument<NO_WHITESPACE>"ᶜ" ;
+                        term  ::=  argument<NO_WHITESPACE>"ᶜ" (24) ;
 
 
