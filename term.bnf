@@ -1,5 +1,5 @@
 
 
-                        term  ::=  argument<NO_WHITESPACE>"ᶜ" (44) ;
+                        term  ::=  argument<NO_WHITESPACE>"ᶜ" - TOPOLOGY_COMPLEMENT ;
 
 
